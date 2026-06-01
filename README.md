@@ -1,6 +1,6 @@
 # Deploying a Scalable ML Pipeline with FastAPI
 
-GitHub repo: https://github.com/ZionRog/Deploying-a-Scalable-ML-Pipeline-with-FastAPI
+GitHub repo: https://github.com/ZionRog/Deploying-a-Scalable-ML-Pipeline-with-FastAPI-
 
 This project trains a classification model on Census Bureau data, checks its
 performance on slices of the data, and serves it through a FastAPI app.
